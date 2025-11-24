@@ -1,0 +1,19 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f7fafc; color:#0f172a; }
+.header { background:#0b74de; color:white; padding:16px 24px; }
+.app { min-height:100vh; }
+.container { padding: 20px; max-width: 1100px; margin: 0 auto; background: white; margin-top: 18px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.bar { display:flex; gap:10px; align-items:center; margin-bottom:12px; }
+.bar input { padding:8px 10px; width:260px; border-radius:6px; border:1px solid #ddd; }
+.bar select { padding:8px 10px; border-radius:6px; border:1px solid #ddd; }
+.bar button { padding:8px 10px; border-radius:6px; border:none; cursor:pointer; margin-left:8px; }
+.products { width:100%; border-collapse: collapse; }
+.products th, .products td { border-bottom: 1px solid #eee; padding:12px; text-align:left; vertical-align: middle; }
+.products img { border-radius:6px; }
+.label { padding:6px 10px; border-radius: 999px; font-weight:600; font-size:13px; }
+.label.in { background:#d1fae5; color:#065f46; }
+.label.out { background:#fee2e2; color:#991b1b; }
+.sidebar { position: fixed; right: 20px; top: 80px; width:360px; background:white; border-radius:8px; padding:14px; box-shadow:0 6px 24px rgba(2,6,23,0.2); max-height:80vh; overflow:auto; }
+.sidebar table { width:100%; border-collapse: collapse; }
+.sidebar th, .sidebar td { padding:6px 8px; border-bottom:1px solid #eee; }
+button { background:#0b74de; color:white; }
+button.secondary { background:#e2e8f0; color:#0f172a; }
